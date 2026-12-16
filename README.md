@@ -11,7 +11,13 @@ Galvenā repozitorija
 - TODO: Man nav
 
 ## Kā palaist?
-TODO: pievieno īsu lietotāja ceļvedi.
+- Nokopē šīs repozitorijas HTTPS saiti
+- Atvērt VSCode
+- Nospied -> Ctrl + Shift + P
+- Raktsti -> Git Clone
+- Iekopēt saiti un spied Enter
+- Izvēlies, kur glabāt repozitoriju
+- Apēd kūku!
 
 ## MI rīku izmantošana
 TODO: norādi, kam izmantoji MI rīkus projekta gaitā.
