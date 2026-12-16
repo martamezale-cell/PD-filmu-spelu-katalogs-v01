@@ -11,12 +11,15 @@ Galvenā repozitorija
 - TODO: Man nav
 
 ## Kā palaist?
+- Pārliecinies, ka tev ir Git uz sistēmas
 - Nokopē šīs repozitorijas HTTPS saiti
 - Atvērt VSCode
 - Nospied -> Ctrl + Shift + P
 - Raktsti -> Git Clone
 - Iekopēt saiti un spied Enter
 - Izvēlies, kur glabāt repozitoriju
+- Instalē nepieciešamās bibliotēkas ar pip install -r requirements.txt
+- Palaid kodu!
 - Apēd kūku!
 
 ## MI rīku izmantošana
