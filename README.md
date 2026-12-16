@@ -18,7 +18,7 @@ Galvenā repozitorija
 - Raktsti -> Git Clone
 - Iekopēt saiti un spied Enter
 - Izvēlies, kur glabāt repozitoriju
-- Instalē nepieciešamās bibliotēkas ar pip install -r requirements.txt
+- Instalē nepieciešamās bibliotēkas ar **pip install -r requirements.txt**
 - Palaid kodu!
 - Apēd kūku!
 
